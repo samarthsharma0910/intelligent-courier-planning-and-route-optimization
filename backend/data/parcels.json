@@ -1,0 +1,20 @@
+[
+  {"id": "P001", "weight": 2, "priority": "High", "deadline": "2026-12-10 10:00", "location": "A"},
+  {"id": "P002", "weight": 5, "priority": "Medium", "deadline": "2026-12-10 14:00", "location": "B"},
+  {"id": "P003", "weight": 3, "priority": "Low", "deadline": "2026-12-11 09:00", "location": "C"},
+  {"id": "P004", "weight": 4, "priority": "High", "deadline": "2026-12-10 11:00", "location": "A"},
+  {"id": "P005", "weight": 6, "priority": "Medium", "deadline": "2026-12-11 10:00", "location": "D"},
+  {"id": "P006", "weight": 2, "priority": "Low", "deadline": "2026-12-12 09:00", "location": "E"},
+  {"id": "P007", "weight": 3, "priority": "High", "deadline": "2026-12-10 15:00", "location": "B"},
+  {"id": "P008", "weight": 4, "priority": "Medium", "deadline": "2026-12-11 11:00", "location": "F"},
+  {"id": "P009", "weight": 5, "priority": "Low", "deadline": "2026-12-12 10:00", "location": "C"},
+  {"id": "P010", "weight": 2, "priority": "High", "deadline": "2026-12-10 09:00", "location": "D"},
+  {"id": "P011", "weight": 3, "priority": "Medium", "deadline": "2026-12-11 12:00", "location": "E"},
+  {"id": "P012", "weight": 6, "priority": "High", "deadline": "2026-12-10 16:00", "location": "G"},
+  {"id": "P013", "weight": 2, "priority": "Low", "deadline": "2026-12-12 11:00", "location": "H"},
+  {"id": "P014", "weight": 4, "priority": "Medium", "deadline": "2026-12-11 13:00", "location": "I"},
+  {"id": "P015", "weight": 3, "priority": "High", "deadline": "2026-12-10 17:00", "location": "F"},
+  {"id": "P016", "weight": 5, "priority": "Low", "deadline": "2026-12-12 12:00", "location": "G"},
+  {"id": "P017", "weight": 2, "priority": "Medium", "deadline": "2026-12-11 14:00", "location": "H"},
+  {"id": "P018", "weight": 4, "priority": "High", "deadline": "2026-12-10 18:00", "location": "I"}
+]
